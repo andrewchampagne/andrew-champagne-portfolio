@@ -4,7 +4,6 @@ import DatePub from "../components/blog/DatePub.astro";
 import Tag from "../components/ui/Tag.astro";
 import Capsule from "../components/ui/Capsule.astro";
 import NavArticle from "../components/layout/NavArticle.astro";
-import ListPosts from "../components/blog/ListPosts.astro";
 import NavigationArticles from "../components/layout/NavigationArticles.astro";
 import Share from "../components/ui/Share.astro";
 const { frontmatter } = Astro.props;
@@ -95,13 +94,12 @@ import Heading from "../components/ui/Heading.astro";
             <div
               aria-label="Photo of Fernando Aldair López Ponce (EFEELE) for the blog"
               class="size-10 bg-cover bg-center rounded-full drop-shadow-lg"
-              style="background-image: url(/images/efeeleprofile.webp);"
+              style="background-image: url(/images/acprofile.jpg);"
             >
             </div>
             <a
               id={frontmatter.title}
               class="leading-0 text-sm font-semibold items-center gap-3 text-blacktext dark:text-riptide-50"
-              href="/blog"
               >{frontmatter.author}
             </a>
           </div>
@@ -134,9 +132,6 @@ import Heading from "../components/ui/Heading.astro";
     <div class="px-8">
       <NavigationArticles />
       <hr class="text-mint-300/50" />
-    </div>
-    <div class="px-8 max-sm:px-4">
-      <ListPosts currentPostUrl={Astro.url.pathname} />
     </div>
   </div>
 </Layout>

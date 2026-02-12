@@ -110,6 +110,26 @@ export const languages: Record<string, Language> = {
     name: "Python",
     iconName: "python",
   },
+  tensorflow: {
+    name: "TensorFlow",
+    iconName: "code",
+  },
+  pytorch: {
+    name: "PyTorch",
+    iconName: "code",
+  },
+  networkx: {
+    name: "NetworkX",
+    iconName: "code",
+  },
+  react: {
+    name: "React",
+    iconName: "code",
+  },
+  linux: {
+    name: "Linux",
+    iconName: "code",
+  },
 };
 
 export const getLanguage = (lang: string): Language => {
